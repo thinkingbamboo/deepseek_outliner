@@ -1,0 +1,2 @@
+# deepseek_outliner
+一个自动记录DeepSeek对话并生成逻辑树的浏览器插件
